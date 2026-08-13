@@ -1,0 +1,144 @@
+bisa buatin gw planning untuk :
+Aplikasi forum community dan optimize windows / tweker windows gitu bernama "Phitimi"
+
+Tujuan :
+- untuk membantu pc atau laptop low end agar lebih optimal untuk dimainkan
+- tergantung pada config, apa yang mau di turn off / turn on
+- Dynamis dengan turn on di laptop/pc masing (contohnya windows defender user on, kalo di apknya juga off, tapi kalo di matiin via apk gw itu juga bisa, jadi dynamis)
+- dan juga ada economy untuk kebutuhan optimize versi pro (jika user ga mau beli pro bisa pake virtual coin dengan nama "Phi Coin" dengan lambang "P" kek dollar $ gituin
+- economy juga bisa di send, trade dan di bet ke game 
+
+
+- apk desktop (windows 10/11)
+- require Register / login (keyauth)
+- register : username, password, invite code (require)
+- login : username/email, password
+
+Main Page :
+- Optimize 
+- Forum
+- Email
+- Game
+- Store
+- ToS
+- Admin panel (tidak boleh dilihatkan di client, wajib email2 tertentu di server database)
+- Profile Setting
+- Account Manager
+
+Sub Page :
+1. Optimize :
+-  Windows 10 / windows 11
+- Ram
+- Gpu
+- Network
+- Service 
+- Config
+2. Forum
+- Global Chat
+- Config Community Upload
+3. Game
+- Miner 
+- Coin Flip
+- Blackjack
+
+
+Feature : 
+- Optimize :
+1. harus ada semua kek ram leak optimizer, network lantency, windows apprence, adjust performce sesuai windows
+2. boleh cari refrensi dari github (minimal 5 github yang relean dengan star paling tinggi di github)
+- game :
+1.Miner : minimal bet 25P, minimal bom 3 maks 20, ada 25 kotak, user boleh pilih bebas nanti server yang putuskan disitu ada bom / gems, kalo ada gems di tambahi 5%, tapi kalo bomb langsung kalo, kalo mau berhenti ada tombol cashout
+2. coin flip : tail or head, minimal bet 25P
+3. Balckjack : main kartu dengan bot bandar, presentasi menangnya semakin menurun jika user bermain terus dalam kurun waktu 24 jam, minimal bet 25P
+
+Style :
+boleh pake c / c++ / python / lainnya yang penting ui nya clean dan smooth kek apk perusahaan gede lainnya, smooth ga ada render satu satu element
+- costume style :
+1. drop down (jangan pake default, intinya universal dropdown ini ada icon, label nama, dan check box jika variabel yg di request itu multi true)
+2. search bar (wajib ada icon pencarian dan hasil pencarian itu ada dropdownnya di bawah search bar)
+3. Textbox (wajib ada icon, tergantung icon yang di request dan alightnya dimana)
+stylenya corner nya 5-25 px aja untuk semua corner, dan jangan ada header diatas warna putih, hilangin kalo bisa
+4. bikin security untuk client dan server 
+
+Rules :
+1. Multi login account: yakni memakai banyak ip / mac address untuk login kedalam satu akun
+2. Account Ip Register and ip login not katch: perbedaan ip antara ip pas register dan pas login
+3. Account duplicate Phicoin: terdeteksi angka yang di server dengan yang di client berbeda
+4. Game Hacking : terlah memanipulasi game yang anda demi keuntungan pribadi
+5. Reuploader : reupload config orang lain tanpa seizin creator tersebut
+6. another reason : Diban oleh headadmin atau lebih tinggi dengan alasan khusus 
+
+Keamanan :
+- Tidak percaya dengan semua data client (kecuali user input kek game, upload png / jpg/ gif, chat, dan config)
+- semua data dikelola oleh server melalui traffic yang aman
+- Keamanan pada login dan keyauth
+- Anti ddos (kasih rate limit 5 request to server per 10 detik)
+- jika melanggar rules, ban hwid + ip forever
+
+
+Data Collection: 
+- Ask user for administration execute
+- ask user for warning data collection 
+- Hwid, discord email/gmail, IP, mac address
+- Optional : Discord username, Discord Id
+
+Rank :
+1.Free Trial
+- Acces basic optimize
+
+2. Pro (25.000 IDR Via Server discord ticket)
+- Access all optimize
+- Banner Profile
+- Name Custome theme
+- Glow name (color costume)
+- Icon on right name (png/jpg only)
+
+3.  Nexus (150.000 IDR Via server discord ticket)
+- all feature pro
+- All profile feature (.gif access)
+- icon gif
+- Big name post
+(Button dirrect to ticket server channel / invite if user belum ada di server)
+
+Admin panel :
+- Announcement 
+0. type (Via email, global chat, all)
+1. By server / User (kalo server, titlenya atau creadit nya by server, kalo user ada nama user yang mengirimkan requestnya)
+2. Text (bisa di format kek bold, italic, underline, size, color dan bisa juga import png, jpg, dan bisa import video mp4, dan juga bisa import link di dalam text)
+3. send to everyone (nanti muncul di atas global chat / windows app jika itu owner yang announcement atau seusia type)
+
+- Logs (User upload, user chat, user logging, user loggout, user optimize) (Username, Ip, What is doing, Level, detection)
+1. level : normal,low,mid,high (ini untul mengindetifikasikan level keamanan, makin tinggi levelnya adalah tanda user telah melawati batas user permission default yang di sesuaikan dengan rank user tersebut)
+2. detection: N/A, Normal / Mid / High / Spammer (Untuk mengindentifikasi request dair user tersebut ke server selama 24 jam terakhir) katagori normal itu 5 request per 10 detik dikali 24 jam
+- Ban 
+1. Username/Gmail/IP/Hwid
+2. Reason
+3. Type (Ban Account / Ban device / ban all device) (all device termasuk semua device yang berada di network user / email user) (tidak ada kalo di unban type)
+4. Apply ban / Unban Aplly
+
+- Promotion (owner only)
+1. Username/Email
+2 Promote to headmin/admin
+3. apply
+
+Rank admin :
+- Admin
+1. Bisa cek logs
+2. menghapus post orang lain dengan alasan
+3. menghapus message orang lain dengan alasan
+4. bisa request ban account ke atasan
+
+- headadmin
+1. semua yang bisa dilakuin admin
+2. bisa ban account
+3. bisa unban account
+4. bisa announcement 
+
+- owner (absolutely highest) (hanya satu email account)
+0. semua fitur headadmin
+1. kebal terhadap semua rate limit
+2. kebal ban, pesan tidak bisa dihapus kecuali owner itu sendiri
+3. bisa promotion account
+
+- kasih penjelasan dengan No format text dan lainnya, no emotion
+- ada saran?
